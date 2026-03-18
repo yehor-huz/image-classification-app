@@ -1,0 +1,11 @@
+__pycache__/
+confusion/
+confusionFT/
+data/
+experiment_paramsFT/
+metrics/
+metricsFT/
+models/
+*.csv
+*.xlsx
+*.docx
